@@ -69,6 +69,18 @@
       "title": "",
       "blockBackground": "white",
       "content": "<img src='https://raw.githubusercontent.com/RADAR-base/radar-self-enrolment-definitions/refs/heads/main/projects/STAGING_PROJECT/resources/kcl-logo.png' alt='KCL logo' style='width:72px; display:block; margin:16px auto 8px; opacity:0.95;' width='72'/>"
+    },
+    {
+      "blockType": "hero",
+      "noCard": true,
+      "title": "Help us understand…",
+      "subtitle": "A sentence or two about why the study matters and who can take part.",
+      "ctas": [
+        {
+          "text": "Join the study",
+          "href": "/enrol"
+        }
+      ]
     }
   ]
 }
