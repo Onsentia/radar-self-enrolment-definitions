@@ -2,7 +2,7 @@
   "blocks": [
     {
       "blockType": "column",
-      "blockBackground": "white",
+      "blockBackground": "#F5F5F5",
       "content": {
         "block1": {
           "blockType": "markdown",
