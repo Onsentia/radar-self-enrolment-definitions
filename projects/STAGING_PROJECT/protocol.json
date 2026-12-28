@@ -186,18 +186,18 @@
       },
       "palette": {
         "background": {
-          "default": "#ffffff"
+          "default": "#F5F8F9"
         },
         "primary": {
-          "light": "#B2BBE2",
-          "main": "#8897D3",
-          "dark": "#5F6A94",
-          "contrastText": "#1A1A1A"
+          "light": "#5BBBC6",
+          "main": "#0297A7",
+          "dark": "#016A75",
+          "contrastText": "#FFFFFF"
         },
         "secondary": {
-          "light": "#736F7C",
-          "main": "#272235",
-          "dark": "#1B1825",
+          "light": "#597781",
+          "main": "#002E3D",
+          "dark": "#00202B",
           "contrastText": "#FFFFFF"
         },
         "success": {
