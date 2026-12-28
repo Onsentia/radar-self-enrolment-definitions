@@ -195,10 +195,10 @@
           "contrastText": "#ffffff"
         },
         "secondary": {
-          "light": "#D6BCFA",
-          "main": "#A78BFA",
-          "dark": "#6D28D9",
-          "contrastText": "#1F2937"
+          "light": "#B6AECE",
+          "main": "#8F83B4",
+          "dark": "#645C7E",
+          "contrastText": "#FFFFFF"
         },
         "success": {
           "main": "#02a765"
@@ -220,7 +220,7 @@
           },
           "styleOverrides": {
             "root": {
-              "borderRadius": 0
+              "borderRadius": 28
             }
           }
         },
