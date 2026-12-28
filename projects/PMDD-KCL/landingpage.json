@@ -57,7 +57,13 @@
         "block1": {
           "blockType": "hero",
           "title": "Help us explore premenstrual disorders across the menstrual cycle",
-          "subtitle": "Join a King's College London research study using wearable and questionnaire data to better understand PMDD.<br /><br /><button style='font-size:1.05rem; padding:12px 28px; border-radius:999px;' variant='contained' href='PMDD-KCL/enrol'>Join Study</button>"
+          "subtitle": "Join a King's College London research study using wearable and questionnaire data to better understand PMDD.<br /><br /><button style='font-size:1.05rem; padding:12px 28px; border-radius:999px;' variant='contained' href='PMDD-KCL/enrol'>Join Study</button>",
+          "ctas": [
+            {
+              "text": "Join the study",
+              "href": "/enrol"
+            }
+          ]
         },
         "block2": {
           "blockType": "markdown",
