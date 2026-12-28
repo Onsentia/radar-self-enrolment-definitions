@@ -195,9 +195,9 @@
           "contrastText": "#1A1A1A"
         },
         "secondary": {
-          "light": "#B6AECE",
-          "main": "#8F83B4",
-          "dark": "#645C7E",
+          "light": "#736F7C",
+          "main": "#272235",
+          "dark": "#1B1825",
           "contrastText": "#FFFFFF"
         },
         "success": {
