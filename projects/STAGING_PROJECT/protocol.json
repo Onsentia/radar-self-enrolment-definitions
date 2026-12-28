@@ -189,10 +189,10 @@
           "default": "#F5F8F9"
         },
         "primary": {
-          "light": "#5BBBC6",
-          "main": "#0297A7",
-          "dark": "#016A75",
-          "contrastText": "#FFFFFF"
+          "light": "#98CBD1",
+          "main": "#61AFB8",
+          "dark": "#447B81",
+          "contrastText": "#1A1A1A"
         },
         "secondary": {
           "light": "#597781",
@@ -220,7 +220,7 @@
           },
           "styleOverrides": {
             "root": {
-              "borderRadius": 28
+              "borderRadius": 8
             }
           }
         },
