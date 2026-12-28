@@ -220,7 +220,7 @@
           },
           "styleOverrides": {
             "root": {
-              "borderRadius": 8
+              "borderRadius": 28
             }
           }
         },
