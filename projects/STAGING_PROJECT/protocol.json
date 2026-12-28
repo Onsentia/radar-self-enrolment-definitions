@@ -217,6 +217,11 @@
             "sx": {
               "borderRadius": 3
             }
+          },
+          "styleOverrides": {
+            "root": {
+              "borderRadius": 0
+            }
           }
         },
         "MuiAppBar": {
