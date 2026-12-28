@@ -1,10 +1,10 @@
 {
-    "blocks": [
-        {
-            "blockType": "markdown",
-            "noCard": false,
-            "title": "Privacy Policy",
-            "content": "..."
-        }
-    ]
+  "blocks": [
+    {
+      "blockType": "markdown",
+      "noCard": false,
+      "title": "Privacy Policy",
+      "content": "..."
+    }
+  ]
 }
