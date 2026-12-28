@@ -189,10 +189,10 @@
           "default": "#ffffff"
         },
         "primary": {
-          "light": "#253168",
-          "main": "#0E1B4D",
-          "dark": "#080F2E",
-          "contrastText": "#ffffff"
+          "light": "#B2BBE2",
+          "main": "#8897D3",
+          "dark": "#5F6A94",
+          "contrastText": "#1A1A1A"
         },
         "secondary": {
           "light": "#B6AECE",
